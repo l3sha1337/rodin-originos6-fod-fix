@@ -1,4 +1,4 @@
-# FOD Gate Native (``odin` / OriginOS 6)
+# FOD Gate Native (`Rodin` / OriginOS 6)
 
 Native **0ms** Jiiov FOD & TouchFeature LHBM fix for **POCO X7 Pro (`rodin`)** running **OriginOS 6** ports (KernelSU / APatch / Magisk module).
 
