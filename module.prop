@@ -1,0 +1,6 @@
+id=fod_gate
+name=FOD Gate rodin Native (OriginOS 6)
+version=v3.1-opt
+versionCode=31
+author=rodin
+description=Native 0ms Jiiov FOD & TouchFeature hook (librodin_fp_compat) for OriginOS 6 on POCO X7 Pro.
